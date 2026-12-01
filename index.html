@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Branding & Consumer Buying Behaviour | Presentation</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons for premium UI look -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="dark-theme">
+
+  <!-- Main Presentation Container -->
+  <div class="presentation-container">
+    
+    <!-- Top Header Bar -->
+    <header class="deck-header">
+      <div class="header-logo" id="header-logo-btn" style="cursor: pointer;" title="Back to Welcome Screen">
+        <i data-lucide="leaf" class="logo-icon"></i>
+        <span class="logo-text">ECO<span>BRAND</span></span>
+      </div>
+      <div class="header-topic">Green Branding & Consumer Behaviour</div>
+      <div class="header-controls">
+        <button id="home-btn" class="control-btn" title="Back to Welcome Screen">
+          <i data-lucide="home"></i>
+        </button>
+        <button id="theme-btn" class="control-btn" title="Toggle Theme">
+          <i data-lucide="sun"></i>
+        </button>
+        <button id="fullscreen-btn" class="control-btn" title="Fullscreen">
+          <i data-lucide="maximize-2"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Slide Deck Workspace -->
+    <main class="slide-workspace">
+      
+      <!-- Left Sidebar: Progress Indicator -->
+      <aside class="slide-nav-sidebar">
+        <div class="slide-counter">
+          <span id="current-slide-num" class="active-num">01</span>
+          <span class="separator"></span>
+          <span id="total-slides-num" class="total-num">11</span>
+        </div>
+        <div class="indicator-dots" id="dots-container">
+          <!-- Dot navigation dynamically generated in JS -->
+        </div>
+      </aside>
+
+      <!-- Center Slide Frame -->
+      <section class="slides-container" id="slides-container">
+
+        <!-- SLIDE 1: WELCOME SCREEN / HOME DASHBOARD (NEW) -->
+        <article class="slide active" id="slide-1" data-slide-type="title">
+          <div class="slide-bg-overlay circle-glow"></div>
+          <div class="slide-grid title-grid">
+            
+            <div class="title-content animate-fade-in">
+              <span class="badge"><i data-lucide="layout-grid"></i> Interactive Presentation Hub</span>
+              <h1 class="main-title">Green Branding & <br><span class="accent-text">Consumer Buying Behaviour</span></h1>
+              <p class="subtitle">A National Symposium paper presentation exploring Sustainable Business Growth.</p>
+              
+              <div class="welcome-action-box">
+                <button class="start-presentation-btn" id="start-presentation-btn">
+                  <i data-lucide="play-circle"></i>
+                  <span>Start Presentation</span>
+                </button>
+              </div>
+
+              <div class="presenter-card glass-card">
+                <div class="presenter-info">
+                  <span class="role">Presenter(s)</span>
+                  <span class="name">Research Team</span>
+                  <span class="dept">Department of Computer Science & Business Systems</span>
+                </div>
+                <div class="college-logo">
+                  <i data-lucide="graduation-cap"></i>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Panel: Interactive Table of Contents Grid (Home Screen Navigation) -->
+            <div class="title-visual animate-zoom-in">
+              <div class="dashboard-menu glass-card">
+                <h3>Presentation Hub Menu</h3>
+                <div class="dashboard-grid">
+                  <button class="dashboard-card" data-jump="2">
+                    <div class="dash-card-icon"><i data-lucide="book-open"></i></div>
+                    <div class="dash-card-body">
+                      <h4>01. Introduction</h4>
+                      <span>Concepts & Definitions</span>
+                    </div>
+                  </button>
+                  <button class="dashboard-card" data-jump="3">
+                    <div class="dash-card-icon"><i data-lucide="heart"></i></div>
+                    <div class="dash-card-body">
+                      <h4>02. The Green Shift</h4>
+                      <span>Why Choose Eco-Friendly</span>
+                    </div>
+                  </button>
+                  <button class="dashboard-card" data-jump="4">
+                    <div class="dash-card-icon"><i data-lucide="brain"></i></div>
+                    <div class="dash-card-body">
+                      <h4>03. Key Drivers</h4>
+                      <span>Psychological Factors</span>
+                    </div>
+                  </button>
+                  <button class="dashboard-card" data-jump="5">
+                    <div class="dash-card-icon"><i data-lucide="activity"></i></div>
+                    <div class="dash-card-body">
+                      <h4>04. Decision Dynamics</h4>
+                      <span>Interactive Journey Map</span>
+                    </div>
+                  </button>
+                  <button class="dashboard-card" data-jump="6">
+                    <div class="dash-card-icon"><i data-lucide="bar-chart-3"></i></div>
+                    <div class="dash-card-body">
+                      <h4>05. Business Growth</h4>
+                      <span>Animated SVG ROI Chart</span>
+                    </div>
+                  </button>
+                  <button class="dashboard-card" data-jump="7">
+                    <div class="dash-card-icon"><i data-lucide="compass"></i></div>
+                    <div class="dash-card-body">
+                      <h4>06. Case Studies</h4>
+                      <span>Global Brand Pioneers</span>
+                    </div>
+                  </button>
+                  <button class="dashboard-card" data-jump="8">
+                    <div class="dash-card-icon"><i data-lucide="shield-alert"></i></div>
+                    <div class="dash-card-body">
+                      <h4>07. Challenges</h4>
+                      <span>Risk & Friction Meters</span>
+                    </div>
+                  </button>
+                  <button class="dashboard-card" data-jump="9">
+                    <div class="dash-card-icon"><i data-lucide="lightbulb"></i></div>
+                    <div class="dash-card-body">
+                      <h4>08. Suggestions</h4>
+                      <span>Strategic Blueprint</span>
+                    </div>
+                  </button>
+                  <button class="dashboard-card" data-jump="10">
+                    <div class="dash-card-icon"><i data-lucide="check-circle-2"></i></div>
+                    <div class="dash-card-body">
+                      <h4>09. Summary</h4>
+                      <span>Conclusions & Q&A</span>
+                    </div>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div class="speaker-notes-content">
+            Welcome to the presentation dashboard. This interactive home screen allows you to jump directly to any section of the presentation when prompted by judges, or you can start sequentially by clicking the 'Start Presentation' button.
+          </div>
+        </article>
+
+        <!-- SLIDE 2: TITLE SLIDE / HERO COVER -->
+        <article class="slide" id="slide-2" data-slide-type="title">
+          <div class="slide-bg-overlay"></div>
+          <div class="slide-grid title-grid">
+            <div class="title-content animate-fade-in">
+              <span class="badge"><i data-lucide="award"></i> Presenter Details</span>
+              <h1 class="main-title">Green Branding & <br><span class="accent-text">Consumer Buying Behaviour</span></h1>
+              <p class="subtitle">A Strategic Imperative for Sustainable Business Growth & Brand Loyalty</p>
+              
+              <div class="presenter-card glass-card">
+                <div class="presenter-info">
+                  <span class="role">Presenter(s)</span>
+                  <span class="name">Research Team</span>
+                  <span class="dept">Department of Computer Science & Business Systems</span>
+                </div>
+                <div class="college-logo">
+                  <i data-lucide="graduation-cap"></i>
+                </div>
+              </div>
+            </div>
+            <div class="title-visual animate-zoom-in">
+              <div class="visual-wrapper">
+                <img src="assets/hero_eco_branding.jpg" alt="Green Branding and Sustainable Tech" class="hero-image">
+                <div class="glow-accent"></div>
+              </div>
+            </div>
+          </div>
+          <div class="speaker-notes-content">
+            Let's begin with the conceptual foundations of the paper: Green Branding and Consumer Buying Behaviour.
+          </div>
+        </article>
+
+        <!-- SLIDE 3: INTRODUCTION -->
+        <article class="slide" id="slide-3" data-slide-type="standard">
+          <div class="slide-header">
+            <span class="slide-category">02. Introduction</span>
+            <h2 class="slide-title">Demystifying the Green Convergence</h2>
+          </div>
+          <div class="slide-grid col-2">
+            <div class="content-left flex-column">
+              <div class="glass-card term-definition">
+                <h3 class="card-heading"><i data-lucide="leaf"></i> Green Branding</h3>
+                <p>The practice of promoting products, services, or corporate identities by highlighting their eco-friendly attributes, ethical supply chains, and low environmental impact.</p>
+              </div>
+              <div class="glass-card term-definition">
+                <h3 class="card-heading"><i data-lucide="users"></i> Consumer Buying Behaviour</h3>
+                <p>The cognitive, emotional, and social decision-making processes that drive individuals to search, select, purchase, and recommend eco-conscious alternatives.</p>
+              </div>
+            </div>
+            <div class="content-right">
+              <div class="glass-card highlight-card green-glow">
+                <span class="quote-icon">“</span>
+                <p class="quote-text">Sustainability is no longer a corporate social responsibility checkbox. It is the primary lens through which the modern consumer evaluates brand authenticity and value.</p>
+                <div class="key-takeaway">
+                  <strong>Central Thesis:</strong> Value alignment drives brand equity far more than price-sensitivity in the modern market landscape.
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="speaker-notes-content">
+            Green branding is the brand's active message, while consumer buying behavior is the customer's response. The convergence of these two represents a shift from purely transactional buying to value-aligned purchasing.
+          </div>
+        </article>
+
+        <!-- SLIDE 4: THE GREEN SHIFT -->
+        <article class="slide" id="slide-4" data-slide-type="standard">
+          <div class="slide-header">
+            <span class="slide-category">03. The Green Shift</span>
+            <h2 class="slide-title">Why Consumers Prefer Eco-Friendly Products</h2>
+          </div>
+          <div class="slide-grid col-2-image-right">
+            <div class="content-left">
+              <div class="stagger-list">
+                <div class="list-item-glass">
+                  <div class="list-num">01</div>
+                  <div class="list-body">
+                    <h4>Personal Health & Safety</h4>
+                    <p>Reduction in toxic chemicals, synthetic additives, and artificial processing directly translates to organic safety and wellness benefits for the buyer.</p>
+                  </div>
+                </div>
+                <div class="list-item-glass">
+                  <div class="list-num">02</div>
+                  <div class="list-body">
+                    <h4>Altruistic Environmentalism</h4>
+                    <p>A conscious effort to mitigate climate change, reduce plastic pollution, and lower personal carbon footprint for future generations.</p>
+                  </div>
+                </div>
+                <div class="list-item-glass">
+                  <div class="list-num">03</div>
+                  <div class="list-body">
+                    <h4>Psychological 'Warm Glow'</h4>
+                    <p>The positive emotional feedback loop and moral satisfaction derived from participating in pro-environmental action.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="content-right image-panel">
+              <div class="visual-wrapper">
+                <img src="assets/consumer_buying.jpg" alt="Sustainable Consumer Choice" class="slide-image">
+                <div class="glow-accent-mint"></div>
+              </div>
+            </div>
+          </div>
+          <div class="speaker-notes-content">
+            The motivation behind green choices is multi-dimensional. It starts with selfish motivations like health, scales to altruistic ones like saving the planet, and concludes with a psychological 'warm glow' effect.
+          </div>
+        </article>
+
+        <!-- SLIDE 5: DRIVERS OF GREEN PURCHASES -->
+        <article class="slide" id="slide-5" data-slide-type="standard">
+          <div class="slide-header">
+            <span class="slide-category">04. Psychological Drivers</span>
+            <h2 class="slide-title">Key Factors Influencing Green Purchases</h2>
+          </div>
+          <div class="slide-grid col-4-cards">
+            <div class="glass-card feature-card">
+              <div class="card-icon-wrapper"><i data-lucide="brain"></i></div>
+              <h3>Environmental Attitude</h3>
+              <p>The level of ecological knowledge and intrinsic motivation to protect natural resources drives green selection.</p>
+            </div>
+            <div class="glass-card feature-card">
+              <div class="card-icon-wrapper"><i data-lucide="share-2"></i></div>
+              <h3>Social Influence</h3>
+              <p>Peer opinion, community values, and "conspicuous conservation" (projecting green status) trigger behavioral mimicry.</p>
+            </div>
+            <div class="glass-card feature-card">
+              <div class="card-icon-wrapper"><i data-lucide="sparkles"></i></div>
+              <h3>Perceived Consumer Effectiveness</h3>
+              <p>The consumer's confidence that their individual purchase decision truly makes an impact on environmental survival.</p>
+            </div>
+            <div class="glass-card feature-card">
+              <div class="card-icon-wrapper"><i data-lucide="wallet"></i></div>
+              <h3>Green Premium Tolerability</h3>
+              <p>The customer's willingness to pay extra for sustainable manufacturing, ethical sourcing, and bio-degradable packaging.</p>
+            </div>
+          </div>
+          <div class="speaker-notes-content">
+            These 4 psychological pillars form the foundation of green buying. Notice how Social Influence (or status) and Perceived Consumer Effectiveness are major drivers that brands must optimize for.
+          </div>
+        </article>
+
+        <!-- SLIDE 6: BRAND DECISION DYNAMICS -->
+        <article class="slide" id="slide-6" data-slide-type="standard">
+          <div class="slide-header">
+            <span class="slide-category">05. Decision Dynamics</span>
+            <h2 class="slide-title">Interactive Green Consumer Decision Journey</h2>
+          </div>
+          <div class="slide-grid col-2">
+            
+            <!-- Left Side: Interactive Step Roadmap nodes -->
+            <div class="content-left flex-column">
+              <p class="section-desc">Click each node below to trace how green branding transforms the standard buying process:</p>
+              
+              <div class="roadmap-nodes">
+                <button class="roadmap-node active" data-step="1">
+                  <div class="node-num">1</div>
+                  <div class="node-txt">
+                    <h4>Discovery & Trigger</h4>
+                    <span>Awareness Activation</span>
+                  </div>
+                  <i data-lucide="chevron-right" class="node-chevron"></i>
+                </button>
+                <div class="node-connector"></div>
+                
+                <button class="roadmap-node" data-step="2">
+                  <div class="node-num">2</div>
+                  <div class="node-txt">
+                    <h4>Authenticity Audit</h4>
+                    <span>Eco-Label Verification</span>
+                  </div>
+                  <i data-lucide="chevron-right" class="node-chevron"></i>
+                </button>
+                <div class="node-connector"></div>
+                
+                <button class="roadmap-node" data-step="3">
+                  <div class="node-num">3</div>
+                  <div class="node-txt">
+                    <h4>Premium Assessment</h4>
+                    <span>Value-Price Balance</span>
+                  </div>
+                  <i data-lucide="chevron-right" class="node-chevron"></i>
+                </button>
+                <div class="node-connector"></div>
+                
+                <button class="roadmap-node" data-step="4">
+                  <div class="node-num">4</div>
+                  <div class="node-txt">
+                    <h4>Advocacy & Loop</h4>
+                    <span>Social Sharing & Rebuy</span>
+                  </div>
+                  <i data-lucide="chevron-right" class="node-chevron"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Right Side: Content Box updated dynamically by JS -->
+            <div class="content-right">
+              <div class="glass-card process-detail-card" id="process-detail-card">
+                <div class="detail-header">
+                  <div class="detail-icon"><i data-lucide="eye"></i></div>
+                  <h3 id="detail-title">Step 1: Discovery & Trigger</h3>
+                </div>
+                <div class="detail-body">
+                  <p id="detail-desc">The buying cycle triggers when a consumer discovers a need, overlaid with ecological awareness. Traditional branding targets basic functions; green branding activates the environmental subconscious, linking the product with natural sustainability.</p>
+                  
+                  <div class="detail-metric-box">
+                    <span class="metric-label">Key Behavioral Driver</span>
+                    <span class="metric-value" id="detail-driver">Intrinsic Environmental Attitude</span>
+                  </div>
+                  
+                  <ul class="detail-bullets" id="detail-bullets">
+                    <li>Activates environmental moral values in initial searches</li>
+                    <li>Positions eco-consciousness as a fundamental purchase parameter</li>
+                    <li>Saves search costs through high green brand visibility</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+          <div class="speaker-notes-content">
+            This interactive diagram traces the 4 steps of the customer journey. In Step 1, the ecological trigger is activated. Step 2 represents auditing brand credentials. Step 3 is overcoming the pricing dilemma. Step 4 completes the loyalty loop through social proof.
+          </div>
+        </article>
+
+        <!-- SLIDE 7: BUSINESS PAYOFF -->
+        <article class="slide" id="slide-7" data-slide-type="standard">
+          <div class="slide-header">
+            <span class="slide-category">06. Business Payoff & ROI</span>
+            <h2 class="slide-title">Market Growth & Brand ROI Metrics</h2>
+          </div>
+          <div class="slide-grid col-2-image-right">
+            <div class="content-left flex-column">
+              <div class="stats-grid">
+                <div class="stat-box glass-card">
+                  <span class="stat-val" id="stat-loyal">65%</span>
+                  <span class="stat-lbl">Increase in Brand Loyalty</span>
+                </div>
+                <div class="stat-box glass-card">
+                  <span class="stat-val" id="stat-premium">35%</span>
+                  <span class="stat-lbl">Willingness to Pay Premium</span>
+                </div>
+              </div>
+              <div class="glass-card bullet-points-card">
+                <h3>Sustainable Growth Core Pillars</h3>
+                <ul class="standard-bullets">
+                  <li><strong>Market Valuation:</strong> Companies high in ESG metrics attract premium valuations and lower debt capital costs.</li>
+                  <li><strong>Retention Factor:</strong> Green customers exhibit a 3.2x higher lifetime customer value compared to price-driven buyers.</li>
+                </ul>
+              </div>
+            </div>
+            
+            <!-- Right Side: Animated SVG Line Chart -->
+            <div class="content-right chart-panel flex-column">
+              <div class="glass-card dynamic-chart-card">
+                <div class="chart-header">
+                  <h4>Revenue Growth Comparison (5-Year Projection)</h4>
+                  <div class="chart-legend">
+                    <span class="legend-item"><span class="legend-color green"></span> Green Branding</span>
+                    <span class="legend-item"><span class="legend-color red"></span> Traditional</span>
+                  </div>
+                </div>
+                
+                <div class="svg-container">
+                  <svg viewBox="0 0 500 280" class="live-svg-chart">
+                    <!-- Grid Lines -->
+                    <line x1="50" y1="40" x2="480" y2="40" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                    <line x1="50" y1="90" x2="480" y2="90" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                    <line x1="50" y1="140" x2="480" y2="140" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                    <line x1="50" y1="190" x2="480" y2="190" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                    <line x1="50" y1="240" x2="480" y2="240" stroke="rgba(255,255,255,0.1)" stroke-width="2" />
+                    
+                    <!-- Axis Labels -->
+                    <text x="40" y="45" class="axis-lbl" text-anchor="end">200%</text>
+                    <text x="40" y="95" class="axis-lbl" text-anchor="end">150%</text>
+                    <text x="40" y="145" class="axis-lbl" text-anchor="end">100%</text>
+                    <text x="40" y="195" class="axis-lbl" text-anchor="end">50%</text>
+                    <text x="40" y="245" class="axis-lbl" text-anchor="end">0%</text>
+                    
+                    <!-- X Axis Labels -->
+                    <text x="70" y="265" class="axis-lbl" text-anchor="middle">Year 1</text>
+                    <text x="170" y="265" class="axis-lbl" text-anchor="middle">Year 2</text>
+                    <text x="270" y="265" class="axis-lbl" text-anchor="middle">Year 3</text>
+                    <text x="370" y="265" class="axis-lbl" text-anchor="middle">Year 4</text>
+                    <text x="470" y="265" class="axis-lbl" text-anchor="middle">Year 5</text>
+                    
+                    <!-- Traditional Brand Line (Muted Red dashed) -->
+                    <path d="M 70 240 L 170 210 L 270 200 L 370 185 L 470 170" fill="none" class="chart-line line-red" />
+                    
+                    <!-- Green Brand Line (Glowing Neon Green) -->
+                    <path d="M 70 240 Q 170 220, 270 160 T 470 60" fill="none" class="chart-line line-green" />
+                    
+                    <!-- Interactive Markers (Dots) -->
+                    <circle cx="470" cy="170" r="4" class="dot dot-red" />
+                    <circle cx="470" cy="60" r="6" class="dot dot-green" />
+                    
+                    <!-- Callout Label -->
+                    <rect x="360" y="25" width="100" height="24" rx="4" class="chart-callout-bg" />
+                    <text x="410" y="41" class="chart-callout-txt" text-anchor="middle">ROI +180%</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="speaker-notes-content">
+            This slide represents business metrics. Notice the live SVG line chart comparisons: Traditional business strategies show linear, flattening growth (red line), while companies deploying authentic Green Branding show an exponential ROI trajectory (neon green line) over 5 years.
+          </div>
+        </article>
+
+        <!-- SLIDE 8: SUCCESS IN ACTION -->
+        <article class="slide" id="slide-8" data-slide-type="standard">
+          <div class="slide-header">
+            <span class="slide-category">07. Success in Action</span>
+            <h2 class="slide-title">Case Studies: Global Pioneers</h2>
+          </div>
+          <div class="slide-grid col-3-cards">
+            
+            <div class="glass-card case-card patagonia">
+              <div class="case-header">
+                <span class="brand-badge patagonia-badge">Patagonia</span>
+                <i data-lucide="compass" class="brand-icon"></i>
+              </div>
+              <h3>The Activist Brand</h3>
+              <p class="case-sub">"Don't Buy This Jacket" Campaign</p>
+              <ul class="case-bullets">
+                <li>Anti-consumerism messaging that skyrocketed customer trust and loyalty.</li>
+                <li>1% for the Planet pledge generating massive community retention.</li>
+                <li>Free lifetime product repair program.</li>
+              </ul>
+            </div>
+
+            <div class="glass-card case-card tesla">
+              <div class="case-header">
+                <span class="brand-badge tesla-badge">Tesla</span>
+                <i data-lucide="zap" class="brand-icon"></i>
+              </div>
+              <h3>The Aspirational Shift</h3>
+              <p class="case-sub">Premium Eco-Performance</p>
+              <ul class="case-bullets">
+                <li>Re-positioned electric vehicles as superior, high-tech, and luxurious.</li>
+                <li>Green branding became a badge of elite social status and performance.</li>
+                <li>Created a self-funding infrastructure.</li>
+              </ul>
+            </div>
+
+            <div class="glass-card case-card ikea">
+              <div class="case-header">
+                <span class="brand-badge ikea-badge">IKEA</span>
+                <i data-lucide="home" class="brand-icon"></i>
+              </div>
+              <h3>Democratized Circularity</h3>
+              <p class="case-sub">Mass Market Sustainability</p>
+              <ul class="case-bullets">
+                <li>Targeting 100% circular, renewable, and recyclable materials by 2030.</li>
+                <li>Enabling affordable sustainability, breaking the luxury green barrier.</li>
+                <li>Heavy wind and solar self-generation.</li>
+              </ul>
+            </div>
+
+          </div>
+          <div class="speaker-notes-content">
+            Look at Patagonia's radical approach: telling customers to repair instead of buy new, which ironically increased brand sales and loyalty. Tesla turned green driving into a luxury status symbol. IKEA democratized eco-friendly furniture.
+          </div>
+        </article>
+
+        <!-- SLIDE 9: THE HARD TRUTHS -->
+        <article class="slide" id="slide-9" data-slide-type="standard">
+          <div class="slide-header">
+            <span class="slide-category">08. Challenges</span>
+            <h2 class="slide-title">The Friction Points in Green Transition</h2>
+          </div>
+          <div class="slide-grid col-3-cards">
+            
+            <div class="glass-card danger-card flex-column">
+              <div class="card-icon-wrapper red"><i data-lucide="shield-alert"></i></div>
+              <h3>The Spectre of Greenwashing</h3>
+              <p>Vague, deceptive, or exaggerated eco-claims lead to extreme consumer backlash, audits, and permanent brand value degradation.</p>
+              
+              <div class="meter-wrapper">
+                <div class="meter-lbl"><span>Brand Backlash Risk</span><span class="red-text bold">85%</span></div>
+                <div class="meter-bar-container"><div class="meter-bar" data-width="85%"></div></div>
+              </div>
+            </div>
+            
+            <div class="glass-card danger-card flex-column">
+              <div class="card-icon-wrapper red"><i data-lucide="scale"></i></div>
+              <h3>The Attitude-Behaviour Gap</h3>
+              <p>While 80% of buyers express high concern, only 25% purchase green items due to checkout cost priorities (price premium friction).</p>
+              
+              <div class="meter-wrapper">
+                <div class="meter-lbl"><span>Conversion Gap Severity</span><span class="red-text bold">75%</span></div>
+                <div class="meter-bar-container"><div class="meter-bar" data-width="75%"></div></div>
+              </div>
+            </div>
+            
+            <div class="glass-card danger-card flex-column">
+              <div class="card-icon-wrapper red"><i data-lucide="network"></i></div>
+              <h3>Complex Supply Audits</h3>
+              <p>Tracking raw materials, carbon off-sets, and chemical processing standards from resource to delivery is incredibly expensive.</p>
+              
+              <div class="meter-wrapper">
+                <div class="meter-lbl"><span>Operational Complexity</span><span class="red-text bold">65%</span></div>
+                <div class="meter-bar-container"><div class="meter-bar" data-width="65%"></div></div>
+              </div>
+            </div>
+            
+          </div>
+          <div class="speaker-notes-content">
+            Green transition is not easy. These three elements represent major threats. Risk of backlash due to greenwashing is very high at 85%. The conversion gap is at 75%, and operational tracking complexity is at 65%.
+          </div>
+        </article>
+
+        <!-- SLIDE 10: STRATEGIC BLUEPRINT -->
+        <article class="slide" id="slide-10" data-slide-type="standard">
+          <div class="slide-header">
+            <span class="slide-category">09. Suggestions & Blueprint</span>
+            <h2 class="slide-title">Recommendations for Winning Green Brands</h2>
+          </div>
+          <div class="slide-grid col-2">
+            <div class="content-left">
+              <div class="stagger-list">
+                <div class="list-item-glass outline-glow">
+                  <div class="list-num">A</div>
+                  <div class="list-body">
+                    <h4>Radical Supply Transparency</h4>
+                    <p>Utilize transparent tracking codes, publish carbon impact metrics, and seek credible third-party validations (e.g. B-Corp certification).</p>
+                  </div>
+                </div>
+                <div class="list-item-glass outline-glow">
+                  <div class="list-num">B</div>
+                  <div class="list-body">
+                    <h4>Co-Benefit Positioning</h4>
+                    <p>Market the primary features first (comfort, health, utility) and highlight environmental metrics as the secondary luxury benefit.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="content-right">
+              <div class="stagger-list">
+                <div class="list-item-glass outline-glow">
+                  <div class="list-num">C</div>
+                  <div class="list-body">
+                    <h4>Educational Gamification</h4>
+                    <p>Create visual calculators on checkout pages showing specific trees saved or waste avoided to keep buyers morally engaged.</p>
+                  </div>
+                </div>
+                <div class="list-item-glass outline-glow">
+                  <div class="list-num">D</div>
+                  <div class="list-body">
+                    <h4>Circular Business Loops</h4>
+                    <p>Transition from linear supply architectures to buy-back discounts, product renting models, and fully bio-compostable packages.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="speaker-notes-content">
+            Brands must respond with transparency, co-benefit marketing (positioning quality first, eco-friendliness second), gamified impact counters, and circular business designs to successfully bridge the attitude gap.
+          </div>
+        </article>
+
+        <!-- SLIDE 11: CONCLUSION -->
+        <article class="slide" id="slide-11" data-slide-type="title">
+          <div class="slide-bg-overlay circle-glow"></div>
+          <div class="slide-grid title-grid">
+            <div class="title-content animate-fade-in">
+              <span class="badge"><i data-lucide="check-circle-2"></i> Presentation Summary</span>
+              <h1 class="main-title">The Future of <br>Commerce is <span class="accent-text">Green</span></h1>
+              <p class="subtitle">Brands that build ecological integrity today will secure consumer loyalty tomorrow.</p>
+              
+              <div class="thanks-contact glass-card">
+                <h3>Thank You!</h3>
+                <div class="contact-details">
+                  <p><i data-lucide="mail"></i> presenter.research@domain.com</p>
+                  <p><i data-lucide="message-square"></i> Open for Questions & Discussion</p>
+                </div>
+              </div>
+            </div>
+            <div class="title-visual animate-zoom-in">
+              <div class="conclusion-box glass-card">
+                <h3>Key Takeaways</h3>
+                <div class="takeaway-item">
+                  <i data-lucide="shield-check"></i>
+                  <p><strong>Authenticity Over Marketing:</strong> Greenwashing triggers failure; genuine sustainability drives brand trust.</p>
+                </div>
+                <div class="takeaway-item">
+                  <i data-lucide="trending-up"></i>
+                  <p><strong>Loyalty Multiplier:</strong> Eco-branding secures long-term customer lifecycles and retention.</p>
+                </div>
+                <div class="takeaway-item">
+                  <i data-lucide="globe"></i>
+                  <p><strong>Strategic Growth:</strong> Ecological responsibility and business ROI are mutually reinforcing forces.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="speaker-notes-content">
+            Thank you for your time. In summary, green branding is not a passing trend; it is the fundamental future of business. I am now open for any questions you might have.
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Right Panel: Speaker Notes Panel -->
+      <aside class="speaker-notes-sidebar" id="notes-sidebar">
+        <div class="notes-header">
+          <h3><i data-lucide="book-open"></i> Speaker Notes</h3>
+          <button id="close-notes-btn" class="close-btn"><i data-lucide="x"></i></button>
+        </div>
+        <div class="notes-body" id="notes-body">
+          Select a slide to see presenter notes here.
+        </div>
+      </aside>
+
+    </main>
+
+    <!-- Bottom Controls Bar -->
+    <footer class="deck-footer">
+      <div class="footer-left">
+        <button id="toggle-notes-btn" class="footer-btn">
+          <i data-lucide="book-open"></i> <span>Speaker Notes</span>
+        </button>
+      </div>
+      
+      <!-- Slide Progress Bar -->
+      <div class="footer-center">
+        <div class="progress-bar-container">
+          <div class="progress-bar-fill" id="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <div class="deck-arrows">
+          <button id="prev-slide-btn" class="arrow-btn" title="Previous Slide (Left Arrow / Backspace)">
+            <i data-lucide="chevron-left"></i>
+          </button>
+          <button id="next-slide-btn" class="arrow-btn active" title="Next Slide (Right Arrow / Spacebar)">
+            <i data-lucide="chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- JS Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
